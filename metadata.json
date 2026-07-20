@@ -1,0 +1,6 @@
+{
+  "name": "Millennium Diagnostic Centre Admin Dashboard",
+  "description": "Role-based diagnostic and clinic operations management portal for administrators and doctors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
